@@ -10,7 +10,7 @@
 ```
 APP_ENV=local
 APP_DEBUG=true
-APP_KEY=base64:DEHsOQLy5dSv87p7H8BVuS1FUt8VEri5xv2kastfM7k=
+APP_KEY=
 APP_TIMEZONE=UTC
 
 DB_CONNECTION=mysql
@@ -23,5 +23,9 @@ DB_PASSWORD=PASSWORD_PHPMYADMIN
 CACHE_DRIVER=file
 QUEUE_DRIVER=sync
 ```
-8) Pour démarrer le serveur, **toujours** taper cette commande : `php -S localhost:8080 -t public/`
-9) Si vous avez bien configuré, vous avez accès à la base de données.
+8) Lancer la commande `php artisan key:generate`
+9) Lancer la commande `php artisan jwt:secret`
+10) Lancer la commande `composer dump-autoload`
+11) Faire les migrations (création des tables dans la bdd) avec la commande `php artisan migrate`
+12) Lancer les seeders (Remplissage des tables) avec la commande `php artisan db:seed`
+13) Pour démarrer le serveur, **toujours** taper cette commande : `php -S localhost:8080 -t public/`
