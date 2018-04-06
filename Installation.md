@@ -1,4 +1,11 @@
-Étapes pour installer lumen et démarrer le projet
+### Prérequis
+
+* Travailler avec Visual Studio Code ou un autre IDE mais pas **Sublime Text**. Vous irez bien plus vite avec un autre éditeur.
+* Installer **Postman** pour tester vos requêtes. 
+* Avoir PHP 7.0 minimum. Si vous utilisez Wamp, il suffit de changer la version dans les paramètres. 
+* Penser à changer les variables d'environnement (sur Windows) afin de pouvoir lancer les commandes commençant par `php`. Faites attention à la version.
+
+### Étapes pour installer lumen et démarrer le projet
 
 1) Installer **[composer](https://getcomposer.org/download/)**
 2) Faire un dossier LOFTI sur votre PC et y aller
