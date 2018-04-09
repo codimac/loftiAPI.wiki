@@ -10,6 +10,7 @@
 1) Installer **[composer](https://getcomposer.org/download/)**
 2) Faire un dossier LOFTI sur votre PC et y aller
 3) Clone le repo dedans `git clone git@github.com:codimac/loftiAPI.git`
+3 bis) Allre sur la branche auth
 4) Aller dans le répertoire et installer les packages : `composer install`
 5) Créer une base de données `imacboard` sur phpmyadmin en interclassement utf8_general_ci
 6) copier le fichier `.env.example` et le coller en le renommant `.env`
