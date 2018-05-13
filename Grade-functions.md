@@ -7,6 +7,8 @@
 
 Fetch all the grade for one student
 
+Method : GET
+
 Input : request (student_id)
 
 Return $grades with column (grade.grade, grade.coefficient, subject.name)
@@ -21,6 +23,8 @@ Sorted by subject.name
 
 Fetch all the grade for one student in a given subject
 
+Method : GET
+
 Input : request (student_id, subject_id)
 
 Return $grades with column (grade.grade, grade.coefficient, subject.name)
@@ -33,6 +37,8 @@ Return $grades with column (grade.grade, grade.coefficient, subject.name)
 
 Fetch all the grade for one student in a given UE
 
+Method : GET
+
 Input : request (student_id, subject_id)
 
 Return $grades with column (subject.name, subject.coefficient, grade.grade, grade.coefficient)
@@ -44,6 +50,8 @@ Sorted by subject.name
 
 
 **getGradesStudentSemester(Request $request)** 
+
+Method : GET
 
 Fetch all the grade for one student in a given semester
 
@@ -61,6 +69,8 @@ Sorted by ue.name
 
 **getGradesPromoSubject(Request $request)** 
 
+Method : GET
+
 Fetch all the grade for a promo in a given subject
 
 Input : request (promo, subject_id)
@@ -75,6 +85,8 @@ Return $grades with column (grade.grade, grade.coefficient)
 
 Fetch all the grade for a promo in a given UE
 
+Method : GET
+
 Input : request (promo, ue_id)
 
 Return $grades with column (subject.name, subject.coefficient, grade.grade, grade.coefficient)
@@ -87,6 +99,8 @@ Sorted by subject.name
 **getGradesPromoUe(Request $request)** 
 
 Fetch all the grade for a promo in a given semester
+
+Method : GET
 
 Input : request (promo, semester_id)
 
@@ -102,6 +116,9 @@ Sorted by ue.name
 **addGradesAssignment(Request $request)**
 
 Add grades and assignments associated
+
+Method : POST
+
 Input : ?
 
 
@@ -111,6 +128,8 @@ Input : ?
 
 Update a grade to a student
 
+Method : PUT
+
 Input : request (grade, coefficient)
 
 
@@ -119,6 +138,8 @@ Input : request (grade, coefficient)
 **deleteGrade(Request $request)**
 
 Delete a grade from a student
+
+Method : DELETE
 
 Input : request (grade_id)
 	
