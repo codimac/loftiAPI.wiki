@@ -15,8 +15,6 @@ Return format : `[ {"grade" : value, "coefficient" : value, "name" : "name"},...
 
 Route : /grades/student/{student_id};
 
-Sorted by subject.name 
-
 
 ***
 
