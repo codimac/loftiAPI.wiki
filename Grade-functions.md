@@ -3,15 +3,17 @@
 
 ## Grades for one student
 
-**getGradesStudent(Request $request)** 
+**getGradesStudent($student_id)** 
 
 Fetch all the grade for one student
 
 Method : GET
 
-Input : request (student_id)
+Input : $student_id
 
-Return $grades with column (grade.grade, grade.coefficient, subject.name)
+Return format : `[ {"grade" : value, "coefficient" : value, "name" : "name"},...] `
+
+Route : /grades/student/{student_id};
 
 Sorted by subject.name 
 
