@@ -13,7 +13,9 @@ Input : $student_id
 
 Return format : `[ {"grade" : value, "coefficient" : value, "name" : "name"},...] `
 
-Route : /grades/student/{student_id};
+Database column equivalent : grade.grade, grade.coefficient, subject.name)
+
+Route : /grades/student/{student_id}
 
 
 ***
@@ -25,10 +27,13 @@ Fetch all the grade for one student in a given subject
 
 Method : GET
 
-Input : request (student_id, subject_id)
+Input : $student_id, $subject_id
 
-Return $grades with column (grade.grade, grade.coefficient, subject.name)
+Return format : `[ {"grade" : value, "coefficient" : value},...]`
 
+Database column equivalent : grade.grade, grade.coefficient)
+
+Route : /grades/student/{student_id}/subject/{subject_id}
 
 ***
 
@@ -39,11 +44,13 @@ Fetch all the grade for one student in a given UE
 
 Method : GET
 
-Input : request (student_id, subject_id)
+Input : $student_id, $ue_id
 
-Return $grades with column (subject.name, subject.coefficient, grade.grade, grade.coefficient)
+Return format : `[ {"name" : "name", "coefficient" : value, "grade" : value, "coefficient" : value},...]`
+
+Database column equivalent : subject.name, subject.coefficient, grade.grade, grade.coefficient)
    
-Sorted by subject.name
+Route : /grades/student/{student_id}/ue/{ue_id}
 
 
 ***
@@ -51,17 +58,17 @@ Sorted by subject.name
 
 **getGradesStudentSemester(Request $request)** 
 
-Method : GET
-
 Fetch all the grade for one student in a given semester
 
-Input : request (student_id, subject_id)
+Method : GET
 
-Return $grades with column (ue.name, subject.name, subject.coefficient ,grade.grade, grade.coefficient)
-   
-Sorted by ue.name
+Input : $student_id, $subject_id
 
+Return format : `[ {"name" : "name", "name" : "name", "coefficient" : value, "grade" : value, "coefficient" : value},...]`
 
+Database column equivalent : ue.name, subject.name, subject.coefficient, grade.grade, grade.coefficient)
+
+Route : /grades/student/{student_id}/semester/{semester_id}
 
 
 	
@@ -73,9 +80,13 @@ Method : GET
 
 Fetch all the grade for a promo in a given subject
 
-Input : request (promo, subject_id)
+Input : $promo, $subject_id
 
-Return $grades with column (grade.grade, grade.coefficient)
+Return format : `[ {"grade" : value, "coefficient" : value},...]`
+
+Database column equivalent : grade.grade, grade.coefficient
+
+Route : /grades/promo/{promo_id}
 
 
 ***
@@ -89,9 +100,11 @@ Method : GET
 
 Input : request (promo, ue_id)
 
-Return $grades with column (subject.name, subject.coefficient, grade.grade, grade.coefficient)
+Return format : `[ {"name" : "name", "coefficient" : value, "grade" : value, "coefficient" : value},...]`
 
-Sorted by subject.name
+Database column equivalent : subject.name, subject.coefficient, grade.grade, grade.coefficient
+
+Route : /grades/promo/{promo_id}/ue/{ue_id}
 
 ***
 
@@ -104,9 +117,11 @@ Method : GET
 
 Input : request (promo, semester_id)
 
-Return $grades with column (ue.name, subject.name, subject.coefficient, grade.grade, grade.coefficient)
+Return format : `[ {"name" : "name", "name" : "name", "coefficient" : value, "grade" : value, "coefficient" : value},...]`
 
-Sorted by ue.name
+Database column equivalent : ue.name, subject.name, subject.coefficient, grade.grade, grade.coefficient
+
+Route : /grades/promo/{promo_id}/semester/{semester_id}
 
 
 
