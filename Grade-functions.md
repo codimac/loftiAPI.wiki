@@ -1,4 +1,4 @@
-[V1] Il manque encore les routes + revoir la gestion de récupération et des coeff avec la nouvelle table devoir (assignment)
+[V2] Fonction méthode get ok (pas de gestion d'erreur pour l'instant), il reste les fonctions relatives à l'ajout, mise à jour, suppression
 
 
 ## Grades for one student
