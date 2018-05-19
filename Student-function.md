@@ -2,7 +2,7 @@
 
 Fetch informations about any student
 
-Method : POST
+Method : GET
 
 Input : $studentId
 
