@@ -1,5 +1,3 @@
-***
-
 **signIn(Request $request)** 
 
 Authenticate the user
