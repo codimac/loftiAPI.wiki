@@ -14,5 +14,7 @@ Return format : `[{
         "td": 1,
         "year": 2019
     }]`
+
+Database column equivalent : `'user.firstname', 'user.lastname', 'user.username', 'student.student_id', 'student.td', 'promo.year'`
   
 Route : `/students/{studentId}`
