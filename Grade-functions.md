@@ -120,38 +120,3 @@ Database column equivalent : student.student_id, ue.name, subject.name, subject.
 
 Route : /grades/promos/{promo_id}/semesters/{semester_id}
 
-
-
-
-## Add Delete Update grades 
-
-**addGradesAssignment(Request $request)**
-
-Add grades and assignments associated
-
-Method : POST
-
-Input : ?
-
-
-***
-
-**updateGrade(Request $request)**
-
-Update a grade to a student
-
-Method : PUT
-
-Input : request (grade, coefficient)
-
-
-***
-
-**deleteGrade(Request $request)**
-
-Delete a grade from a student
-
-Method : DELETE
-
-Input : request (grade_id)
-	
