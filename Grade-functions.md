@@ -1,6 +1,3 @@
-[V2] Fonction méthode get ok (pas de gestion d'erreur pour l'instant), il reste les fonctions relatives à l'ajout, mise à jour, suppression
-
-
 ## Grades for one student
 
 **getGradesStudent($student_id)** 
