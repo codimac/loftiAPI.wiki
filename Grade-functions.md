@@ -134,3 +134,15 @@ Errors code : 415 (invalid input), 400 (no results corresponding to the request)
 
 Route : /grades/promos/{promo_id}/semesters/{semester_id}
 
+
+**addGrade()** 
+
+add one grade to a student in a given subject and assignment
+
+Method : POST
+
+Input : $student_id, $grade, $subject_id
+
+Return code : 200 (success), 403 (forbidden)
+
+Route : /grades/add
