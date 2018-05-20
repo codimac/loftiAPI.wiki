@@ -6,10 +6,8 @@ Method : GET
 
 Input : $id
 
-Return format : [{ "firstname": "Henri", "lastname": "Albert", "username": "student", "student_id": 1, "td": 1, "year": 2019 },...]
+Return format : [{"student_id":107,"username":"bbradtke","absence_id":45,"date":"2018-04-14","justified":1}, ...]
 
-[{"student_id":107,"absence_id":45,"date":"2018-04-14","justified":1}, ...]
-
-Database column equivalent : 'student.student_id', 'absence.absence_id', 'absence.date', 'absence.justified'
+Database column equivalent : 'student.student_id', 'user.username', 'absence.absence_id', 'absence.date', 'absence.justified'
 
 Route : /student/{id}
