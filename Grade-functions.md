@@ -134,6 +134,7 @@ Errors code : 415 (invalid input), 400 (no results corresponding to the request)
 
 Route : /grades/promos/{promo_id}/semesters/{semester_id}
 
+## ADD 
 
 **addGrade()** 
 
