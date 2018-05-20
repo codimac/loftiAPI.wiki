@@ -12,6 +12,8 @@ Return format : `[ {"subject_name" : "name", "grade" : value, "grade_coefficient
 
 Database column equivalent : subject.name, grade.grade, assignment.coefficient)
 
+Errors code : 415 (invalid input), 400 (no results corresponding to the request)
+
 Route : /grades/students/{student_id}
 
 
@@ -30,6 +32,8 @@ Return format : `[ {"grade" : value, "grade_coefficient" : value},...]`
 
 Database column equivalent : grade.grade, assignment.coefficient)
 
+Errors code : 415 (invalid input), 400 (no results corresponding to the request)
+
 Route : /grades/student/{student_id}/subjects/{subject_id}
 
 ***
@@ -46,6 +50,8 @@ Input : $student_id, $ue_id
 Return format : `[ {"subject_name" : "name", "subject_coefficient" : value, "grade" : value, "grade_coefficient" : value},...]`
 
 Database column equivalent : subject.name, subject.coefficient, grade.grade, assignment.coefficient)
+
+Errors code : 415 (invalid input), 400 (no results corresponding to the request)
    
 Route : /grades/students/{student_id}/ues/{ue_id}
 
@@ -65,6 +71,8 @@ Return format : `[ {"ue_name" : "name", "subject_name" : "name", "subject_coeffi
 
 Database column equivalent : ue.name, subject.name, subject.coefficient, grade.grade, assignment.coefficient)
 
+Errors code : 415 (invalid input), 400 (no results corresponding to the request)
+
 Route : /grades/students/{student_id}/semesters/{semester_id}
 
 
@@ -82,6 +90,8 @@ Input : $year, $subject_id
 Return format : `[ {"student.student_id : value", "grade" : value, "grade_coefficient" : value},...]`
 
 Database column equivalent : student.student_id, grade.grade, assignment.coefficient
+
+Errors code : 415 (invalid input), 400 (no results corresponding to the request)
 
 Route : /grades/promos/{promo_id}
 
@@ -101,6 +111,8 @@ Return format : `[ {"student.student_id : value", "subject_name" : "name", "subj
 
 Database column equivalent : student.student_id, subject.name, subject.coefficient, grade.grade, assignment.coefficient
 
+Errors code : 415 (invalid input), 400 (no results corresponding to the request)
+
 Route : /grades/promos/{promo_id}/ues/{ue_id}
 
 ***
@@ -117,6 +129,8 @@ Input : $year, $semester
 Return format : `[ {"student.student_id : value", "ue_name" : "name", "subject_name" : "name", "subject_coefficient" : value, "grade" : value, "grade_coefficient" : value},...]`
 
 Database column equivalent : student.student_id, ue.name, subject.name, subject.coefficient, grade.grade, assignment.coefficient
+
+Errors code : 415 (invalid input), 400 (no results corresponding to the request)
 
 Route : /grades/promos/{promo_id}/semesters/{semester_id}
 
